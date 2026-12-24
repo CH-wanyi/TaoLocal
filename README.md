@@ -1,4 +1,4 @@
-# TaoLocal#淘本地
+# TaoLocal  太朴
 # TaoLocal · Project Introduction 太朴 TaoLocal · 项目介绍TaoLocal · 项目介绍
 
 A personal, offline-first Android app for reading and searching Daoist (Taoist) literature. Open it and it works: no sign-up, no login, and every byte of data stays on the device.一个自用的、离线优先的道家文化阅读与检索 Android 应用。打开即用，不注册、不登录，全部数据留在本机。
